@@ -7,9 +7,9 @@
 3. "Leaving children to the tyranny of their own group is ruinous: it can produce either conformism or juvenile delinquency, and is frequently a mixture of both." (The Crisis in Education, PDF page 199)
 
 ## Where we stopped
-- Stopped at: The Crisis in Education, section II, third basic assumption, PDF page 200, printed folio 15 (INFERRED)
-- Body line: at the end of line 23, right after "prerequisites of a standard curriculum."
-- Next: "However, this description is at fault, not only because it obviously exaggerates in order to drive home a point, but because it fails to take into account how in this process special importance was attached to obliterating as far as possible the distinction between play and work—in favor of the former."
+- Stopped at: The Crisis in Education, section III, PDF page 205, printed folio 20 (INFERRED)
+- Body line: at the end of line 10, right after "necessary function in the life-process of society."
+- Next: "The last to be affected by this process of emancipation were the children, and the very thing that had meant a true liberation for the workers and the women—because they were not only workers and women but persons as well, who therefore had a claim on the public world, that is, a right to see and be seen in it, to speak and be heard —was an abandonment and betrayal in the case of the children, who are still at the stage where the simple fact of life and growth outweighs the factor of personality."
 
 ## Settings
 - Language: en
@@ -19,13 +19,21 @@
 - Corrections: none (companion book)
 
 ## Vocabulary covered (one word per bullet, newest on top)
-2026-11-28 (this sitting, newest)
+2026-11-29 (this sitting, newest)
+
+- The Century of the Child: Ellen Key's 1900 book; the call for education built around the child's own nature
+- regardful: paying attention to something and taking care of it, mindful
+- qua: Latin "as"; "life qua life" is life simply as life
+- belies: contradicts, gives a false picture of
+- debarred: shut out, officially kept from entering or taking part in
+
+Earlier sittings
+
+2026-11-28
 
 - exemplify: to serve as an example of, or to show something by example (you reached for it)
 - inculcate: to fix an idea, habit, or skill in someone's mind by steady repetition
 - pernicious: harmful in a gradual, often hidden way
-
-Earlier sittings
 
 2026-11-27
 
@@ -81,6 +89,15 @@ Earlier sittings
 - Second basic assumption, summed up in your words and checked against the text: the teacher needs no mastery of his subject because people learn by doing, so he learns in front of the pupils and shows how knowledge is produced
 - Third basic assumption: learning replaced by doing, so schools become vocational institutions that teach skills (driving, typing, popularity) and fail at the standard curriculum
 
+- 2026-11-29: play against work: learning by play leaves the child at an infant stage and forgets that childhood is a temporary preparation for adulthood; Alex refined to her words, the loss of "the gradually acquired habit of work"; you said the method itself is inadequate
+- The human child against the animal child: both are becoming, but the child is also a newcomer to a world that was there before him; you restated it as becoming part of the human world, not only learning the requirements of living; Alex noted her word is "world", wider than society
+- Private and public: the public world registers persons and their work, not life as such, so life has to be sheltered; the child's traditional place is the family
+- The new education and the peer group: what exposes the child is the world of children that the new education builds, a public life of a sort; you read it as manufactured by the school once the teacher's authority is withdrawn, so not a real public life
+- Your own link: a real public life is work with thought and without play, tied to her complaint about play replacing work
+- Modern society treats life as the highest good and brings it out of privacy into the public light; educators took these assumptions over without seeing what they would do to the child
+- Emancipation of workers and women, in your words: freed as functions of society, not as persons; your own extension to the child (served as society's need, not the child's need) is not yet in the lines you read
+- Your own thought, offered with doubt: if privacy is respected only as a function, the dark shelter the child needs can be penetrated from outside
+
 ## Open questions
 - If it is a symptom of something larger, how seriously does it deserve to be taken?
 - What exactly does Arendt mean by "malaise" here? The sentence does not name it
@@ -97,6 +114,9 @@ Earlier sittings
 - If the teacher keeps the final word, do you and she disagree, or does your teacher fall outside her assumption?
 - Is her picture of teachers who do not know their own subject adequate to today's classrooms? (you doubt it)
 - How does Rousseau's educator compare with the teacher she describes under the second assumption? (asked, not yet answered)
+- Is the child, like workers and women, emancipated only as a function of society? (your own extension, not yet tested against the text)
+- If privacy were respected for itself rather than as a function, what would a child's shelter look like? (asked, you began answering, not settled)
+- What makes a public life real for her, and why does she call the children's peer group "a sort of fraud"? (you said manufactured by the school, and work without play, not settled)
 
 ## Skill feedback
 - Learner said Alex "pulls me by the string" by ending nearly every discussion turn with a question; the discussion protocol requires this
@@ -225,6 +245,37 @@ Went back to the text to test his own claim about Rousseau and conceded it
 Asked for his note to be checked against the text and against Rousseau's own philosophy
 [POSITION]
 14-15
+```
+
+### Session 2026-11-29
+
+```text
+[VOCAB]
+debarred | 16 | Here, too, under the pretext of respecting the child’s independence, he is debarred from the world of grown-ups and artificially kept in his own, so far as that can be called a world. | shut out, officially kept from entering or taking part in; learner heard it as "the bod" and Alex gave the word | unquizzed
+belies | 16 | This holding back of the child is artificial because it breaks off the natural relationship between grown-ups and children, which consists among other things in teaching and learning, and because at the same time it belies the fact that the child is a developing human being, that childhood is a temporary stage, a preparation for adulthood. | to contradict, to give a false picture of; keeping the child at the infant level contradicts that he is a developing human being | unquizzed
+qua | 18 | In the public world, common to all, persons count, and so does work, that is, the work of our hands that each of us contributes to our common world; but life qua life does not matter there. | Latin "as", "in the capacity of"; life qua life is life simply as life | unquizzed
+regardful | 18 | The world cannot be regardful of it, and it has to be hidden and protected from the world. | paying attention to and taking care of, mindful; the world has no room to look after bare life | unquizzed
+The Century of the Child | 19 | “The Century of the Child,” as we may recall, was going to emancipate the child and free him from the standards derived from the adult world. | a 1900 book by the Swedish writer Ellen Key announcing the child's century and child-centred education; background from Alex, not in the text | unquizzed
+[READINGS]
+Play against work | "learning by playing, in contrast to learning the way grown-ups learn, is less adequate or leaves the child in a pre-adult or infant stage and neglects that childhood is a temporary stage, a preparation for adulthood" | Alex refined: her complaint is the loss of "the gradually acquired habit of work"; learner: "the method is inadequate"
+The human child and the animal child | "she distinguished the human child from the animal child, not only in a state of becoming but also a newcomer; I did not understand the logic" | Alex: the kitten only needs to grow and be trained in living, the child also enters a world that was there before him; learner restated it as becoming part of the human world; Alex: her word is "world", wider than society
+Private and public | "a separation between what a man inside regards as worth living and vital, and what is outside in the common world, is regarded as important, so one has to guard it" | Alex adjusted: it is less about what a man values than about what the public world can register, persons and work and not bare life
+The new education and the peer group | "going out from the four walls of the private home the child goes into the education system and is exposed to a destructive society" | Alex adjusted: what exposes him is the world of children the new education builds, a public life of a sort, which is the irony since it meant to serve the child
+Why the peer group is not a real public life | "it is manufactured by the school, and then we draw the authority of the teacher, so it is a manufactured public aspect and not an actual public"; a real public life is "work of some thought, without play" | Alex tied it to her words, persons and work; the learner's own link is "without play"
+Emancipation of workers and women | "not the emancipation of the person but of the function"; "and so it goes for the child as well, following the need of society and not the need of the child" | first half matches her sentence; the child part is the learner's own extension, not in the lines read
+Modern society's assumptions reach the educators | "the relationship of private life and public world is characteristic of modern society, and it goes further into the educators without them being aware of how it transforms the life of a child" | settled, matches the text
+Privacy as a function | "if privacy is a function of society and not respected for itself, the dark environment the child needs can be penetrated from outside, but I am not certain" | learner's own reasoning; Alex linked it to her famous-parents example and asked what a shelter respected for itself would look like; left open
+[OPEN]
+Is the child, like workers and women, emancipated only as a function of society?
+If privacy were respected for itself rather than as a function, what would a child's shelter look like?
+What makes a public life real for her, and why does she call the children's peer group a sort of fraud?
+[STRENGTHS]
+Summed up passages in his own words before checking them, and said plainly when he was unsure
+Reached the link between privacy treated as a function and the child's need for a dark shelter by his own reasoning
+Offered his own explanation of the peer group as manufactured by the school
+Asked at once for the words he did not know
+[POSITION]
+15-20
 ```
 
 </details>
