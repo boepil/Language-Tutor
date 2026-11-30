@@ -5,6 +5,7 @@
 1. "Rousseau's idea of education: the child is good from birth and should be protected from the influence of a corrupt society by being taught in a separate environment; the teacher's job is also to make that environment better suited to the newborn. Changing society belongs to Rousseau's political writings, not to his idea of education." (The Crisis in Education, PDF page 194)
 2. "Summary of the passage: Arendt says the pathos of the new, older than the eighteenth century but developed politically only then, gave rise to an educational ideal tinged with Rousseauism, in which education became an instrument of politics and political activity itself was a form of education." (The Crisis in Education, PDF page 194)
 3. "Leaving children to the tyranny of their own group is ruinous: it can produce either conformism or juvenile delinquency, and is frequently a mixture of both." (The Crisis in Education, PDF page 199)
+4. "The educator stands as the representative of the world and therefore must assume responsibility for it, although he did not make it and even if he wishes it were other than it is; this responsibility is implicit in being an educator, and in education it takes the form of authority." (The Crisis in Education, PDF page 206)
 
 ## Where we stopped
 - Stopped at: The Crisis in Education, section III, PDF page 205, printed folio 20 (INFERRED)
