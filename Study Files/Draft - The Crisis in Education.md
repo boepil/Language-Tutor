@@ -8,9 +8,9 @@
 4. "The educator stands as the representative of the world and therefore must assume responsibility for it, although he did not make it and even if he wishes it were other than it is; this responsibility is implicit in being an educator, and in education it takes the form of authority." (The Crisis in Education, PDF page 206)
 
 ## Where we stopped
-- Stopped at: The Crisis in Education, section III, PDF page 205, printed folio 20 (INFERRED)
-- Body line: at the end of line 10, right after "necessary function in the life-process of society."
-- Next: "The last to be affected by this process of emancipation were the children, and the very thing that had meant a true liberation for the workers and the women—because they were not only workers and women but persons as well, who therefore had a claim on the public world, that is, a right to see and be seen in it, to speak and be heard —was an abandonment and betrayal in the case of the children, who are still at the stage where the simple fact of life and growth outweighs the factor of personality."
+- Stopped at: The Crisis in Education, section III, the authority passage, PDF page 207, printed folio 22 (INFERRED)
+- Body line: at the end of line 20, right after "simultaneously and inextricably at work together."
+- Next: "In education, on the contrary, there can be no such ambiguity in regard to the present-day loss of authority."
 
 ## Settings
 - Language: en
