@@ -6,6 +6,7 @@
 2. "Summary of the passage: Arendt says the pathos of the new, older than the eighteenth century but developed politically only then, gave rise to an educational ideal tinged with Rousseauism, in which education became an instrument of politics and political activity itself was a form of education." (The Crisis in Education, PDF page 194)
 3. "Leaving children to the tyranny of their own group is ruinous: it can produce either conformism or juvenile delinquency, and is frequently a mixture of both." (The Crisis in Education, PDF page 199)
 4. "The educator stands as the representative of the world and therefore must assume responsibility for it, although he did not make it and even if he wishes it were other than it is; this responsibility is implicit in being an educator, and in education it takes the form of authority." (The Crisis in Education, PDF page 206)
+5. "In education, responsibility for the world takes the form of authority. The educator's authority is not the same as his qualification: qualification is knowing the world and being able to instruct others about it, but authority rests on assuming responsibility for that world. Before the child, the educator is like a representative of all adult inhabitants, pointing out the details and saying: 'This is our world.'" (The Crisis in Education, PDF page 206)
 
 ## Where we stopped
 - Stopped at: The Crisis in Education, section III, the authority passage, PDF page 207, printed folio 22 (INFERRED)
