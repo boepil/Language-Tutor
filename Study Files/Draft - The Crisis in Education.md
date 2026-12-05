@@ -7,11 +7,12 @@
 3. "Leaving children to the tyranny of their own group is ruinous: it can produce either conformism or juvenile delinquency, and is frequently a mixture of both." (The Crisis in Education, PDF page 199)
 4. "The educator stands as the representative of the world and therefore must assume responsibility for it, although he did not make it and even if he wishes it were other than it is; this responsibility is implicit in being an educator, and in education it takes the form of authority." (The Crisis in Education, PDF page 206)
 5. "In education this responsibility for the world takes the form of authority. The authority of the educator and the qualifications of the teacher are not the same thing. Although a measure of qualification is indispensable for authority, the highest possible qualification can never by itself beget authority. The teacher's qualification consists in knowing the world and being able to instruct others about it, but his authority rests on his assumption of responsibility for that world. Vis-à-vis the child it is as though he were a representative of all adult inhabitants, pointing out the details and saying to the child: This is our world." (The Crisis in Education, PDF page 206)
+6. "Because education acts on the non-political, pre-political world between adults and children, it should basically have a conservative attitude; this does not hold for the adult realm, where keeping the status quo leads to destruction, since everything changes constantly and without adapting, changing and renewing, the world will fall into ruin." (The Crisis in Education, PDF page 209)
 
 ## Where we stopped
-- Stopped at: The Crisis in Education, section III, the authority passage, PDF page 207, printed folio 22 (INFERRED)
-- Body line: at the end of line 20, right after "simultaneously and inextricably at work together."
-- Next: "In education, on the contrary, there can be no such ambiguity in regard to the present-day loss of authority."
+- Stopped at: The Crisis in Education, end of section III, right before section IV, PDF page 210 (printed folio unreliable, locate.py only infers it)
+- Body line: at the end of line 5, right after "superannuated and close to destruction."
+- Next: Section IV, "The real difficulty in modern education lies in the fact that, despite all the fashionable talk about a new conservatism, even that minimum of conservation and the conserving attitude without which education is simply not possible is in our time extraordinarily hard to achieve."
 
 ## Settings
 - Language: en
@@ -19,17 +20,22 @@
 - Mode: user_reads
 - Style: 1
 - Corrections: none (companion book)
+- Pronunciation: on, locked (asked 2026-12-05); raised only when you stop to talk, and only what recurs; works from the transcript, so accent cannot be judged
 
 ## Vocabulary covered (one word per bullet, newest on top)
-2026-11-29 (this sitting, newest)
+2026-12-05 (this sitting, newest)
+
+- superannuated: obsolete through age, outdated (you asked)
+
+Earlier sittings
+
+2026-11-29
 
 - The Century of the Child: Ellen Key's 1900 book; the call for education built around the child's own nature
 - regardful: paying attention to something and taking care of it, mindful
 - qua: Latin "as"; "life qua life" is life simply as life
 - belies: contradicts, gives a false picture of
 - debarred: shut out, officially kept from entering or taking part in
-
-Earlier sittings
 
 2026-11-28
 
@@ -62,6 +68,11 @@ Earlier sittings
 
 - malaise: a vague, spreading unease; not the same as malice
 - notwithstanding: despite, in spite of
+
+## Slips to watch
+- Pronunciation (from the transcript only, so some may be transcription): "superannuated" broken up as "nuated"; stress falls on the middle "ann"
+- "world" came through as "word" once at the start of the passage; "hope" as "hopes"; "newness" as "renewance"
+- Strength: long stretches of dense prose read fluently, with clean restarts after a slip
 
 ## What you worked out
 - Opening compares the education crisis, seen in America, with the century's catastrophes; first read as "hardly worth discussing", then saw "as it deserves" means she thinks it deserves serious attention
@@ -100,6 +111,8 @@ Earlier sittings
 - Emancipation of workers and women, in your words: freed as functions of society, not as persons; your own extension to the child (served as society's need, not the child's need) is not yet in the lines you read
 - Your own thought, offered with doubt: if privacy is respected only as a function, the dark shelter the child needs can be penetrated from outside
 
+- 2026-12-05: conservatism belongs to education, whose task is to cherish and protect, because it works in the pre-political world between adults and children; in politics, among adults and equals, keeping the status quo leads to destruction, since everything keeps changing and without adapting and renewing the world falls into ruin (your note, added to the notebook)
+
 ## Open questions
 - If it is a symptom of something larger, how seriously does it deserve to be taken?
 - What exactly does Arendt mean by "malaise" here? The sentence does not name it
@@ -124,6 +137,7 @@ Earlier sittings
 - Learner said Alex "pulls me by the string" by ending nearly every discussion turn with a question; the discussion protocol requires this
 - 2026-11-22: the voice call opened without the skill text; Alex nudged the learner to read on and commented on the text mid-reading, against the top rule; the learner asked Alex to follow the skill, and Alex then read it from the repo and stayed silent while he read
 - 2026-11-28: the learner asked Alex to read ahead and say whether the author answers his open question; Alex first declined under the no-spoilers rule, then did it when the learner asked outright to set the rule aside
+- 2026-12-05: the first repo save of the session was aborted when the voice call connected, and the learner asked that when a save fails Alex first gathers everything he asked for (note, position, settings, pronunciation) and gives him the draft as a .md file to upload himself
 
 ## Session log
 
@@ -278,6 +292,21 @@ Offered his own explanation of the peer group as manufactured by the school
 Asked at once for the words he did not know
 [POSITION]
 15-20
+```
+
+### Session 2026-12-05
+
+```text
+[VOCAB]
+superannuated | | Exactly for the sake of what is new and revolutionary in every child, education must be conservative; it must preserve this newness and introduce it as a new thing into an old world, which, however revolutionary its actions may be, is always, from the standpoint of the next generation, superannuated and close to destruction. | obsolete through age, outdated; the old world is already outdated and near ruin from the next generation's standpoint; learner stopped on it and asked what it means | unquizzed
+[ERRORS]
+Pronunciation, transcript only | "superannuated" broken up as "nuated"; "world" as "word"; "hope" as "hopes"; "newness" as "renewance"
+[READINGS]
+Conservatism in education against politics | "education, because of the non-political, pre-political world we act upon between adults and children, should basically have a conservative attitude, which is not true for the adult realm, where keeping the status quo will lead to destruction as everything changes constantly and without adapting, changing and renewing the world will be in ruin" | added as notebook point six at the learner's request
+[STRENGTHS]
+Read long stretches of dense prose fluently and restarted cleanly after slips
+[POSITION]
+209-210
 ```
 
 </details>
