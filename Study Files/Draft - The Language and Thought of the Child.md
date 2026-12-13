@@ -4,8 +4,8 @@
 
 
 ## Where we stopped
-- Stopped at: Preface, PDF page index 8 (printed folio not available), body line 23, at the end of the line "and deformities of the language which expresses it."
-- Next: line 24, "But this labour does not seem to have taught the psychologist exactly what he wanted"
+- Stopped at: Preface, PDF page index 10 (printed folio not available), body line 3, at the end of the line "general perspective of child mentality which will singularly facilitate the interpretation of"
+- Next: line 4, "its various functions."
 - Source: Books/The language and thought of the child .pdf in the repo (Routledge third edition, Taylor and Francis e-Library)
 
 ## Settings
@@ -18,6 +18,8 @@
 ## Vocabulary covered (one word per bullet, newest on top)
 2026-12-08 (this sitting, newest)
 
+- contingent: a group or share; here a stock of something
+- debility: weakness, lack of strength
 - inaugurates: starts or launches something, a formal beginning
 
 ## Session log
@@ -30,8 +32,10 @@
 ```text
 [VOCAB]
 inaugurates |  | I shall try, however, to state roughly and approximately the special characteristics of his work, so as to indicate wherein consists the novelty of the studies which this volume inaugurates. | starts or launches something; here the volume opens Piaget's series of studies | unquizzed
+debility |  | The weakness, the debility of the child's brain have been cited. | weakness, lack of strength | unquizzed
+contingent |  | on a too limited contingent of associations | noun: a group or share; a too small stock of associations formed | unquizzed
 [POSITION]
-Preface, PDF page index 8 (folio unknown), lines 2-23
+Preface, PDF page index 8-10 (folio unknown)
 ```
 
 </details>
