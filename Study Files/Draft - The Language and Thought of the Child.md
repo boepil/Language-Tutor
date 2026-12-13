@@ -10,7 +10,7 @@
 
 ## Settings
 - Language: en
-- Alex speaks: English
+- Boaz speaks: English
 - Mode: user_reads
 - Style: 1 (direct interlocutor)
 - Corrections: none (companion book, language help only when asked)
