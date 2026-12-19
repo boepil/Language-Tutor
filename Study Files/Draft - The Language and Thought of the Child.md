@@ -2,12 +2,13 @@
 
 ## My notebook
 
+1. "The child is foremost talking to himself, while the adult, after an idea comes to his mind, checks it against an imagined opponent; the child has no such mechanism, so whatever comes to his mind also comes out of his mouth." (Chapter I, Conclusion, PDF page 39)
 
 ## Where we stopped
-- Stopped at: Chapter I (The Functions of Language in Two Children of Six), introduction, PDF page index 18 (printed folio not available), body line 16, at the end of the line "confirmation in the later chapters of the book."
-- Next: line 17, "I. THE MATERIAL"
+- Stopped at: Chapter I, section 11 (Conclusion), PDF page index 39 (printed folio not available; the running header shows 24), body line 7, partway through the line "one of flesh and blood. When, therefore, the adult is brought face to face with his fellow-"
+- Next: line 8, "beings, what he announces to"
 - Source: Books/The language and thought of the child .pdf in the repo (Routledge third edition, Taylor and Francis e-Library)
-- The Preface was read; the two forewords were skipped or only started
+- Section 1 (the example of the talk taken down) was skipped by the learner; he then read from the start of section 11
 
 ## Settings
 - Language: en
@@ -17,7 +18,12 @@
 - Corrections: none (companion book, language help only when asked)
 
 ## Vocabulary covered (one word per bullet, newest on top)
-2026-12-14 (this sitting, newest)
+2026-12-18 (this sitting, newest)
+
+- continence: self-restraint, holding something in
+- eludes: escapes, slips away from
+
+Earlier sittings
 
 - indistinguishable: cannot be told apart
 - provisionally: for now, tentatively, until confirmed
@@ -25,9 +31,6 @@
 - vexed question: a long-debated problem that is never settled
 - excrescence: an abnormal outgrowth, a lump that sticks out
 - soliloquy: speaking aloud to oneself, with no listener
-
-Earlier sittings
-
 - contingent: a group or share; here a stock of something
 - debility: weakness, lack of strength
 - inaugurates: starts or launches something, a formal beginning
@@ -40,9 +43,12 @@ Earlier sittings
 - The soliloquy is closer to stating, as replaying a thought before acting on it
 - Communicating with oneself is still communication (held tentatively, "I guess")
 - Not only some people talk to themselves; whether it is conscious or not is debatable
+- Doubts where Piaget gets the claim that children of five to seven prefer working alone
+- The child talks foremost to himself; the adult, once an idea arrives, checks it against an imagined opponent; the child has no such step, so what comes to mind comes out of his mouth
 
 ## Open questions
 - If talking to oneself counts as communicating, does Piaget's doubt about the function of language still stand?
+- Where does Piaget get the claim that children of five to seven prefer to work alone? He gives no source in the passage
 
 ## Session log
 
@@ -82,6 +88,23 @@ Pressed his own reading with questions, tested it against Alex's, and refined it
 Stopped for exactly the words that mattered and asked for them in the sentence (soliloquy, excrescence, vexed question, communicable, provisionally)
 [POSITION]
 Preface and Chapter I introduction, PDF page index 8 to 18 (folio unknown)
+```
+
+### Session 2026-12-18
+
+```text
+[VOCAB]
+continence |  | He has no verbal continence. | self-restraint, holding something in; the child cannot hold his words back | unquizzed
+eludes |  | Invention eludes this process, but the need for checking and demonstrating calls into being an inner speech addressed throughout to a hypothetical opponent, whom the imagination often pictures as one of flesh and blood. | escapes, slips away from; the creative moment itself is private, only the checking afterwards is social | unquizzed
+[READINGS]
+Chapter I, Conclusion, the adult and invention | the child foremost talks to himself; the adult, after the idea comes, checks it against an opponent; the child has no such mechanism, so whatever comes to mind comes out of his mouth | confirmed against the text; Alex noted the no-mechanism wording is a gloss on Piaget's contrast, close to his no verbal continence
+Chapter I, section on the material | doubts where Piaget gets that children of five to seven prefer to work alone | Alex: the passage gives no source, only observation shows; left with the learner
+[OPEN]
+Where does Piaget get the claim that five to seven year olds prefer to work alone?
+[STRENGTHS]
+Questioned an unsourced claim of Piaget's directly and checked his own summary against the text before filing it
+[POSITION]
+Chapter I sections 1 and 11, PDF page index 18 to 39 (folio unknown)
 ```
 
 </details>
