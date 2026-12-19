@@ -10,8 +10,8 @@
    - From 7 to 8: the desire to work with others appears; egocentric talk loses some of its importance; children begin to understand spoken explanation more than gesture
 
 ## Where we stopped
-- Stopped at: Chapter I, section 11 (Conclusion), PDF page index 41 (printed folio not available; the running header on the previous page shows 26), body line 6, at the end of the line "not yet altogether verbal."
-- Next: line 7, "§ 12. RESULTS AND HYPOTHESES." (position only, never read out)
+- Stopped at: Chapter I, section 12 (Results and Hypotheses), PDF page index 42 (printed folio not available; the running header on the previous page shows 27), body line 26, at the end of the table, at the line "intelligence"
+- Next: line 27, "We shall quickly realize the full importance of egocentrism" (position only, never read out)
 - Source: Books/The language and thought of the child .pdf in the repo (Routledge third edition, Taylor and Francis e-Library)
 - Section 1 (the example of the talk taken down) was skipped by the learner; he then read from the start of section 11
 
@@ -25,6 +25,7 @@
 ## Vocabulary covered (one word per bullet, newest on top)
 2026-12-19 (this sitting, newest)
 
+- fecundation: fertilization, the start of new life; here a symbol of conception and birth
 - supplant: take the place of, stand in for something
 - perpetually: all the time, without end
 - allusion: an indirect reference, a hint instead of a statement
@@ -60,10 +61,15 @@ Earlier sittings
 - An allusion points at something real that a listener could identify, while a dream's pieces may point at nothing real; the children's "he" and "mine" are allusive but fail as communication, which is closer to the dream
 - Piaget's three stages of social life: alone until about five; transitory little groups of two from five; the wish to work with others from seven to eight, when egocentric talk loses some importance and spoken explanation overtakes gesture (added to the notebook)
 - Until about seven or eight gestures carry as much meaning as words; after that words do the main work
+- The table's mythological box, in brackets, is not clear cut; autistic thought belongs to human thought at large, not only to children, and myth may be shared autism
+- Undirected thought serves wishes and desire, directed thought faces reality; both can stay private, and only the directed, reality-facing one is called egocentric
+- Held as his own question for later: whether directed and undirected thought are blurred in young children (Alex: the text so far does not say this; the age comes from the social stages)
 
 ## Open questions
 - If talking to oneself counts as communicating, does Piaget's doubt about the function of language still stand?
 - Where does Piaget get the claim that children of five to seven prefer to work alone? Answered later in the Conclusion: the observations of the two teachers at the Maison des Petits, Mlles Audemars and Lafendel, at one school
+- Is the line between directed and undirected thought blurred in young children, as the learner suspects? Piaget only says the two modes are not separated at their origin; check what he says later (do not raise unprompted)
+- Why is mythological thought in brackets in the table? Not explained in the text so far (do not raise unprompted)
 
 ## Session log
 
@@ -126,6 +132,7 @@ Chapter I sections 1 and 11, PDF page index 18 to 39 (folio unknown)
 
 ```text
 [VOCAB]
+fecundation |  | in order to assimilate it to those more or less conscious images connected with fecundation and the idea of birth | fertilization, the start of new life; here a symbol of conception and birth | unquizzed
 supplant |  | which accompany or even completely supplant the use of words | to take the place of something; here gestures do not only go along with words, they stand in for them | unquizzed
 allusion |  | Everything is indicated by allusion, by pronouns and demonstrative articles—“he, she, the, mine, him, etc.”—which can mean anything in turn, regardless of the demands of clarity or even of intelligibility. | an indirect reference, a hint instead of a statement; shares the Latin root ludere (to play) with illusion; learner first heard it as illusion in the transcript | unquizzed
 intelligibility |  | Everything is indicated by allusion, by pronouns and demonstrative articles—“he, she, the, mine, him, etc.”—which can mean anything in turn, regardless of the demands of clarity or even of intelligibility. | how easily someone else can follow what is said | unquizzed
@@ -135,10 +142,18 @@ perpetually |  | He is more individualized, since he can work in private without
 Chapter I, Conclusion, the child's allusive talk | compared allusion to a dream state, then drew his own line: an allusion refers to an actual thing or occurrence, while a dream could be completely imaginary | Alex agreed and added that the children's pronouns point at real things but the listener cannot tell which, so the failure is closer to the dream
 Chapter I, Conclusion, the closing summary | the adult thinks socially even when alone, the child under seven thinks egocentrically even in the society of others, a nice note | added to the notebook as point two
 Chapter I, Conclusion, the three stages | before about seven gestures weigh as much as words, after that words take precedence; then restated the stages: alone to about five, coupling from five, grouping and verbal understanding after that | confirmed; Alex corrected the middle stage (groups of two, transitory and irregular) and answered his earlier question about the source of the claim: the observations of two teachers at the school. Alex wrongly added a third name from the transcript
+Chapter I section 12, the table | mythological thought is in brackets and the table is mixed up, not clear cut; autistic thought is part of human thought at large, so myth may be shared autism, like storytellers and sorcerers in culture | Alex: Piaget never says in a sentence that mythological thought is communicable, only the bracketed box; the bracket is a hedge, and the link of myth to autism comes from the text just before. Alex added that Piaget uses autistic in Bleuler's sense, not the later clinical sense
+Chapter I section 12, directed and undirected | undirected thought is about the child's desire and wishes, directed thought about reality, both private; only the reality one is egocentric | confirmed with one fix from Alex: egocentric is Piaget's name only for the directed, non-communicable box; the wish box is autistic
+Chapter I section 12, directed and undirected in young children | asked whether up to about seven and a half there is no clear cut, and whether before five autistic or soliloquy thought leaves directed thought out of the child's mechanism | Alex: not stated in the text so far; the child's thought seeks to adapt itself to reality, and the age comes from the social stages; held as his own question for later
+[OPEN]
+Is the line between directed and undirected thought blurred in young children?
+Why is mythological thought in brackets in the table?
 [STRENGTHS]
 Drew his own distinction between allusion and dream and defended it against a wrinkle
+Spotted that the mythological box is the weak point of the table and asked where the text actually says it
+Pressed on the difference between directed and undirected thought until the rows and columns were clear
 [POSITION]
-Chapter I section 11, PDF page index 39 to 41 (folio unknown)
+Chapter I sections 11 and 12, PDF page index 39 to 42 (folio unknown)
 ```
 
 </details>
