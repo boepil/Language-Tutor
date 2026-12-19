@@ -3,10 +3,11 @@
 ## My notebook
 
 1. "The child is foremost talking to himself, while the adult, after an idea comes to his mind, checks it against an imagined opponent; the child has no such mechanism, so whatever comes to his mind also comes out of his mouth." (Chapter I, Conclusion, PDF page 39)
+2. "The adult thinks socially even when he is alone, and the child under seven thinks egocentrically even in the society of others." (Chapter I, Conclusion, PDF page 39)
 
 ## Where we stopped
-- Stopped at: Chapter I, section 11 (Conclusion), PDF page index 39 (printed folio not available; the running header shows 24), body line 7, partway through the line "one of flesh and blood. When, therefore, the adult is brought face to face with his fellow-"
-- Next: line 8, "beings, what he announces to"
+- Stopped at: Chapter I, section 11 (Conclusion), PDF page index 39 (printed folio not available; the running header shows 24), body line 35, at the end of the line "even in the society of others."
+- Next: line 36, "What is the reason for this? It is, in our opinion, twofold."
 - Source: Books/The language and thought of the child .pdf in the repo (Routledge third edition, Taylor and Francis e-Library)
 - Section 1 (the example of the talk taken down) was skipped by the learner; he then read from the start of section 11
 
@@ -18,13 +19,16 @@
 - Corrections: none (companion book, language help only when asked)
 
 ## Vocabulary covered (one word per bullet, newest on top)
-2026-12-18 (this sitting, newest)
+2026-12-19 (this sitting, newest)
 
-- continence: self-restraint, holding something in
-- eludes: escapes, slips away from
+- allusion: an indirect reference, a hint instead of a statement
+- intelligibility: how easily someone else can follow what is said
+- incessantly: without stopping, nearly all the time
 
 Earlier sittings
 
+- continence: self-restraint, holding something in
+- eludes: escapes, slips away from
 - indistinguishable: cannot be told apart
 - provisionally: for now, tentatively, until confirmed
 - communicable: able to be passed on to another person
@@ -45,6 +49,8 @@ Earlier sittings
 - Not only some people talk to themselves; whether it is conscious or not is debatable
 - Doubts where Piaget gets the claim that children of five to seven prefer working alone
 - The child talks foremost to himself; the adult, once an idea arrives, checks it against an imagined opponent; the child has no such step, so what comes to mind comes out of his mouth
+- The adult thinks socially even when alone; the child under seven thinks egocentrically even among others (Piaget's own summary, added to the notebook)
+- An allusion points at something real that a listener could identify, while a dream's pieces may point at nothing real; the children's "he" and "mine" are allusive but fail as communication, which is closer to the dream
 
 ## Open questions
 - If talking to oneself counts as communicating, does Piaget's doubt about the function of language still stand?
@@ -105,6 +111,22 @@ Where does Piaget get the claim that five to seven year olds prefer to work alon
 Questioned an unsourced claim of Piaget's directly and checked his own summary against the text before filing it
 [POSITION]
 Chapter I sections 1 and 11, PDF page index 18 to 39 (folio unknown)
+```
+
+### Session 2026-12-19
+
+```text
+[VOCAB]
+allusion |  | Everything is indicated by allusion, by pronouns and demonstrative articles—“he, she, the, mine, him, etc.”—which can mean anything in turn, regardless of the demands of clarity or even of intelligibility. | an indirect reference, a hint instead of a statement; shares the Latin root ludere (to play) with illusion; learner first heard it as illusion in the transcript | unquizzed
+intelligibility |  | Everything is indicated by allusion, by pronouns and demonstrative articles—“he, she, the, mine, him, etc.”—which can mean anything in turn, regardless of the demands of clarity or even of intelligibility. | how easily someone else can follow what is said | unquizzed
+incessantly |  | Although he talks almost incessantly to his neighbours, he rarely places himself at their point of view. | without stopping, nearly all the time | unquizzed
+[READINGS]
+Chapter I, Conclusion, the child's allusive talk | compared allusion to a dream state, then drew his own line: an allusion refers to an actual thing or occurrence, while a dream could be completely imaginary | Alex agreed and added that the children's pronouns point at real things but the listener cannot tell which, so the failure is closer to the dream
+Chapter I, Conclusion, the closing summary | the adult thinks socially even when alone, the child under seven thinks egocentrically even in the society of others, a nice note | added to the notebook as point two
+[STRENGTHS]
+Drew his own distinction between allusion and dream and defended it against a wrinkle
+[POSITION]
+Chapter I section 11, PDF page index 39 (folio unknown)
 ```
 
 </details>
