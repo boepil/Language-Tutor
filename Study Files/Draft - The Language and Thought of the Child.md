@@ -10,8 +10,8 @@
    - From 7 to 8: the desire to work with others appears; egocentric talk loses some of its importance; children begin to understand spoken explanation more than gesture
 
 ## Where we stopped
-- Stopped at: Chapter I, section 11 (Conclusion), PDF page index 40 (printed folio not available; the running header shows 25), body line 23, at the end of the line "important a part as words."
-- Next: line 24, "A simple way of verifying these hypotheses is to re-examine children between 7 and 8"
+- Stopped at: Chapter I, section 11 (Conclusion), PDF page index 41 (printed folio not available; the running header on the previous page shows 26), body line 6, at the end of the line "not yet altogether verbal."
+- Next: line 7, "§ 12. RESULTS AND HYPOTHESES." (position only, never read out)
 - Source: Books/The language and thought of the child .pdf in the repo (Routledge third edition, Taylor and Francis e-Library)
 - Section 1 (the example of the talk taken down) was skipped by the learner; he then read from the start of section 11
 
@@ -25,6 +25,7 @@
 ## Vocabulary covered (one word per bullet, newest on top)
 2026-12-19 (this sitting, newest)
 
+- supplant: take the place of, stand in for something
 - perpetually: all the time, without end
 - allusion: an indirect reference, a hint instead of a statement
 - intelligibility: how easily someone else can follow what is said
@@ -125,6 +126,7 @@ Chapter I sections 1 and 11, PDF page index 18 to 39 (folio unknown)
 
 ```text
 [VOCAB]
+supplant |  | which accompany or even completely supplant the use of words | to take the place of something; here gestures do not only go along with words, they stand in for them | unquizzed
 allusion |  | Everything is indicated by allusion, by pronouns and demonstrative articles—“he, she, the, mine, him, etc.”—which can mean anything in turn, regardless of the demands of clarity or even of intelligibility. | an indirect reference, a hint instead of a statement; shares the Latin root ludere (to play) with illusion; learner first heard it as illusion in the transcript | unquizzed
 intelligibility |  | Everything is indicated by allusion, by pronouns and demonstrative articles—“he, she, the, mine, him, etc.”—which can mean anything in turn, regardless of the demands of clarity or even of intelligibility. | how easily someone else can follow what is said | unquizzed
 incessantly |  | Although he talks almost incessantly to his neighbours, he rarely places himself at their point of view. | without stopping, nearly all the time | unquizzed
@@ -136,7 +138,7 @@ Chapter I, Conclusion, the three stages | before about seven gestures weigh as m
 [STRENGTHS]
 Drew his own distinction between allusion and dream and defended it against a wrinkle
 [POSITION]
-Chapter I section 11, PDF page index 39 to 40 (folio unknown)
+Chapter I section 11, PDF page index 39 to 41 (folio unknown)
 ```
 
 </details>
