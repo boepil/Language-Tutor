@@ -4,7 +4,10 @@
 
 1. "The child is foremost talking to himself, while the adult, after an idea comes to his mind, checks it against an imagined opponent; the child has no such mechanism, so whatever comes to his mind also comes out of his mouth." (Chapter I, Conclusion, PDF page 39)
 2. "The adult thinks socially even when he is alone, and the child under seven thinks egocentrically even in the society of others." (Chapter I, Conclusion, PDF page 39)
-3. "Piaget divides social life at the school into three stages: up to about five the child works alone; from five, little groups of two form, transitory and irregular; from seven to eight the desire to work with others appears, egocentric talk loses some of its importance, and children begin to understand spoken explanation more than gesture." (Chapter I, Conclusion, PDF page 40)
+3. Piaget's three stages of social life at the school (Chapter I, Conclusion, PDF page 40)
+   - Up to about 5: the child works alone
+   - From 5 to about 7.5: little groups of two form, transitory and irregular
+   - From 7 to 8: the desire to work with others appears; egocentric talk loses some of its importance; children begin to understand spoken explanation more than gesture
 
 ## Where we stopped
 - Stopped at: Chapter I, section 11 (Conclusion), PDF page index 40 (printed folio not available; the running header shows 25), body line 23, at the end of the line "important a part as words."
