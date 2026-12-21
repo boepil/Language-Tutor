@@ -10,8 +10,8 @@
    - From 7 to 8: the desire to work with others appears; egocentric talk loses some of its importance; children begin to understand spoken explanation more than gesture
 
 ## Where we stopped
-- Stopped at: Chapter I, section 12 (Results and Hypotheses), PDF page index 42 (printed folio not available; the running header on the previous page shows 27), body line 26, at the end of the table, at the line "intelligence"
-- Next: line 27, "We shall quickly realize the full importance of egocentrism" (position only, never read out)
+- Stopped at: Chapter I, section 12 (Results and Hypotheses), after the paragraph contrasting private understanding with the difficulty of explaining it to others, especially in adolescence (PDF page index not confirmed)
+- Next: resume immediately after that paragraph; do not read ahead or reveal later text
 - Source: Books/The language and thought of the child .pdf in the repo (Routledge third edition, Taylor and Francis e-Library)
 - Section 1 (the example of the talk taken down) was skipped by the learner; he then read from the start of section 11
 
@@ -23,7 +23,11 @@
 - Corrections: none (companion book, language help only when asked)
 
 ## Vocabulary covered (one word per bullet, newest on top)
-2026-12-19 (this sitting, newest)
+2026-12-21 (this sitting, newest)
+
+- sui generis: unique, one of a kind; literally, of its own kind. In context, Piaget means the distinctive feeling of intellectual satisfaction when something suddenly becomes clear
+
+2026-12-19
 
 - fecundation: fertilization, the start of new life; here a symbol of conception and birth
 - supplant: take the place of, stand in for something
@@ -64,6 +68,7 @@ Earlier sittings
 - The table's mythological box, in brackets, is not clear cut; autistic thought belongs to human thought at large, not only to children, and myth may be shared autism
 - Undirected thought serves wishes and desire, directed thought faces reality; both can stay private, and only the directed, reality-facing one is called egocentric
 - Held as his own question for later: whether directed and undirected thought are blurred in young children (Alex: the text so far does not say this; the age comes from the social stages)
+- Understanding an idea privately is different from explaining it to another person; explanation forces thought into a form another person can follow, and can expose gaps that were hidden in private thought. Piaget says this gap is especially marked in adolescence
 
 ## Open questions
 - If talking to oneself counts as communicating, does Piaget's doubt about the function of language still stand?
@@ -154,6 +159,18 @@ Spotted that the mythological box is the weak point of the table and asked where
 Pressed on the difference between directed and undirected thought until the rows and columns were clear
 [POSITION]
 Chapter I sections 11 and 12, PDF page index 39 to 42 (folio unknown)
+```
+
+
+### Session 2026-12-21
+
+```text
+[VOCAB]
+sui generis | If we consider a certain familiar experience of daily life, we are looking, say, for a solution of some problem. When everything seems quite clear, we have understood, and we experience that sui generis feeling of intellectual satisfaction. | unique, one of a kind; literally, of its own kind; here, the distinctive feeling of intellectual satisfaction when something clicks | answered
+[READINGS]
+Chapter I, section 12, Results and Hypotheses | discussed the paragraph on the gap between private understanding and explaining an idea to another person; Piaget says this gap is especially marked in adolescence, when thought has developed privately without being shaped for communication | summary: explaining makes private reasoning explicit and tests whether another person can follow it
+[POSITION]
+Chapter I, section 12, after the paragraph on adolescent thought and the difficulty of explaining private understanding to others; exact PDF page not confirmed
 ```
 
 </details>
