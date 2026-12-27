@@ -8,7 +8,7 @@
    - Up to about 5: the child works alone
    - From 5 to about 7.5: little groups of two form, transitory and irregular
    - From 7 to 8: the desire to work with others appears; egocentric talk loses some of its importance; children begin to understand spoken explanation more than gesture
-4. "Syncretism is seeing the whole in one jump without comparing it to the observed reality. Perceptual intelligence, between seven and eleven, leaves syncretism and becomes more like an adult's, while verbal intelligence, thinking with no relation to observable reality, stays egocentric." (Chapter I, Results and Hypotheses, PDF page 43)
+4. "Syncretism is seeing the whole in one jump without comparing it to the observed reality. Perceptual intelligence, between seven and eleven, leaves syncretism and becomes more like an adult's, while verbal intelligence, thinking that is separate from immediate observation, keeps very obvious traces of it." (Chapter I, Results and Hypotheses, PDF page 43)
 
 ## Where we stopped
 - Stopped at: Chapter I, section 12 (Results and Hypotheses), PDF page index 43 (printed folio not available; the running header shows 28), body line 39, partway through the line, after "his “verbal intelligence.”" (the learner stopped to ask about perceptual intelligence and syncretism)
@@ -74,7 +74,7 @@ Earlier sittings
 - Undirected thought serves wishes and desire, directed thought faces reality; both can stay private, and only the directed, reality-facing one is called egocentric
 - Held as his own question for later: whether directed and undirected thought are blurred in young children (Alex: the text so far does not say this; the age comes from the social stages; Alex later found that Piaget places syncretism, tied to egocentrism, in both kinds of thought before about 7 or 8)
 - Understanding an idea privately is different from explaining it to another person; explanation forces thought into a form another person can follow, and can expose gaps that were hidden in private thought. Piaget says this gap is especially marked in adolescence
-- Syncretism, in the learner's words, is seeing the whole in one jump without comparing it to observed reality; between 7 and 11 perceptual intelligence leaves syncretism and becomes more like an adult's, while verbal intelligence stays egocentric (added to the notebook)
+- Syncretism, in the learner's words, is seeing the whole in one jump without comparing it to observed reality; between 7 and 11 perceptual intelligence leaves syncretism and becomes more like an adult's, while verbal intelligence, thinking separate from immediate observation, keeps very obvious traces of it (added to the notebook; wording softened at the learner's request to match Piaget)
 
 ## Open questions
 - If talking to oneself counts as communicating, does Piaget's doubt about the function of language still stand?
@@ -187,7 +187,7 @@ Why does egocentric logic stay in verbal thought longer than in perceptual thoug
 [STRENGTHS]
 Asked where Piaget actually argues for collective values, and separated analogy as such from analogy only the thinker can follow
 [POSITION]
-Chapter I section 12, PDF page index 42 to 43 (folio unknown)
+Chapter I section 12, PDF page 42 to 43 (folio unknown)
 ```
 
 </details>
