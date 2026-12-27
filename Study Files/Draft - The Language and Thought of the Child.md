@@ -11,8 +11,8 @@
 4. "Syncretism is seeing the whole in one jump without comparing it to the observed reality. Perceptual intelligence, between seven and eleven, leaves syncretism and becomes more like an adult's, while verbal intelligence, thinking that is separate from immediate observation, keeps very obvious traces of it." (Chapter I, Results and Hypotheses, PDF page 43)
 
 ## Where we stopped
-- Stopped at: Chapter I, section 12 (Results and Hypotheses), PDF page index 43 (printed folio not available; the running header shows 28), body line 39, partway through the line, after "his “verbal intelligence.”" (the learner stopped to ask about perceptual intelligence and syncretism)
-- Next: PDF page 43, line 39, "In the following chapters we" (position only, never read out)
+- Stopped at: end of Chapter I (Results and Hypotheses), PDF page index 44 (printed folio not available; the running header on page 44 shows 29), body line 26, at the end of the line "another."
+- Next: PDF page index 45, line 1, "CHAPTER II" (position only, never read out)
 - Source: Books/The language and thought of the child .pdf in the repo (Routledge third edition, Taylor and Francis e-Library)
 - Section 1 (the example of the talk taken down) was skipped by the learner; he then read from the start of section 11
 
@@ -182,12 +182,13 @@ Chapter I, section 12, the two lists of five points | read both lists (egocentri
 Chapter I, section 12, collective judgments of value | asked how one can deduce that values are collective, not personal | Alex: Piaget does not deduce it, he states it; it is a description of how communication behaves, and ordinary reason is left unexamined
 Chapter I, section 12, perceptual intelligence | asked what perceptual intelligence is, and what egocentric logic in perception means, since adults keep perceptual intelligence | Alex's first guess was a leap to conclusions on a private image; the text later says syncretism, checked at the end of the book and in Chapter III; the learner asked Alex to look ahead and Alex did, giving only these definitions
 Chapter I, section 12, syncretism | in his own words: syncretism is seeing the whole in one jump without comparing it to the observed reality; verbal intelligence is thinking with no relation to observable reality; perceptual intelligence leaves syncretism and becomes more like an adult's, while verbal intelligence stays egocentric | confirmed against the text; the ages are 7 to 11 or 12, not 9 to 11; added to the notebook
+Chapter I, end of section 12 | read the closing paragraphs through the last line of Chapter I without stopping to state a reading | no interpretation to record
 [OPEN]
 Why does egocentric logic stay in verbal thought longer than in perceptual thought? (do not raise unprompted)
 [STRENGTHS]
 Asked where Piaget actually argues for collective values, and separated analogy as such from analogy only the thinker can follow
 [POSITION]
-Chapter I section 12, PDF page 42 to 43 (folio unknown)
+Chapter I section 12, PDF page index 42 to 44 (folio unknown)
 ```
 
 </details>
