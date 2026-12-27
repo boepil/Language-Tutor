@@ -8,10 +8,11 @@
    - Up to about 5: the child works alone
    - From 5 to about 7.5: little groups of two form, transitory and irregular
    - From 7 to 8: the desire to work with others appears; egocentric talk loses some of its importance; children begin to understand spoken explanation more than gesture
+4. "Syncretism is seeing the whole in one jump without comparing it to the observed reality. Perceptual intelligence, between seven and eleven, leaves syncretism and becomes more like an adult's, while verbal intelligence, thinking with no relation to observable reality, stays egocentric." (Chapter I, Results and Hypotheses, PDF page 43)
 
 ## Where we stopped
-- Stopped at: Chapter I, section 12 (Results and Hypotheses), after the paragraph contrasting private understanding with the difficulty of explaining it to others, especially in adolescence (PDF page index not confirmed)
-- Next: resume immediately after that paragraph; do not read ahead or reveal later text
+- Stopped at: Chapter I, section 12 (Results and Hypotheses), PDF page index 43 (printed folio not available; the running header shows 28), body line 39, partway through the line, after "his “verbal intelligence.”" (the learner stopped to ask about perceptual intelligence and syncretism)
+- Next: PDF page 43, line 39, "In the following chapters we" (position only, never read out)
 - Source: Books/The language and thought of the child .pdf in the repo (Routledge third edition, Taylor and Francis e-Library)
 - Section 1 (the example of the talk taken down) was skipped by the learner; he then read from the start of section 11
 
@@ -25,6 +26,10 @@
 ## Vocabulary covered (one word per bullet, newest on top)
 2026-12-21 (this sitting, newest)
 
+- inextricable: impossible to untangle, so knotted the parts cannot be pulled apart
+- syncretism: taking in a whole as one vague lump and connecting everything with everything, without checking the details
+- perceptual intelligence: thinking tied to direct observation, to what the child sees and handles
+- verbal intelligence: thinking cut loose from observation, carried out purely in words
 - sui generis: unique, one of a kind; literally, of its own kind. In context, Piaget means the distinctive feeling of intellectual satisfaction when something suddenly becomes clear
 
 2026-12-19
@@ -67,8 +72,9 @@ Earlier sittings
 - Until about seven or eight gestures carry as much meaning as words; after that words do the main work
 - The table's mythological box, in brackets, is not clear cut; autistic thought belongs to human thought at large, not only to children, and myth may be shared autism
 - Undirected thought serves wishes and desire, directed thought faces reality; both can stay private, and only the directed, reality-facing one is called egocentric
-- Held as his own question for later: whether directed and undirected thought are blurred in young children (Alex: the text so far does not say this; the age comes from the social stages)
+- Held as his own question for later: whether directed and undirected thought are blurred in young children (Alex: the text so far does not say this; the age comes from the social stages; Alex later found that Piaget places syncretism, tied to egocentrism, in both kinds of thought before about 7 or 8)
 - Understanding an idea privately is different from explaining it to another person; explanation forces thought into a form another person can follow, and can expose gaps that were hidden in private thought. Piaget says this gap is especially marked in adolescence
+- Syncretism, in the learner's words, is seeing the whole in one jump without comparing it to observed reality; between 7 and 11 perceptual intelligence leaves syncretism and becomes more like an adult's, while verbal intelligence stays egocentric (added to the notebook)
 
 ## Open questions
 - If talking to oneself counts as communicating, does Piaget's doubt about the function of language still stand?
@@ -161,16 +167,27 @@ Pressed on the difference between directed and undirected thought until the rows
 Chapter I sections 11 and 12, PDF page index 39 to 42 (folio unknown)
 ```
 
-
 ### Session 2026-12-21
 
 ```text
 [VOCAB]
+inextricable |  | We need only recall the inextricable chaos of adolescent thought to realize the truth of this distinction. | impossible to untangle, so knotted the parts cannot be pulled apart | unquizzed
+syncretism |  | In this way, a child may cease between the ages of 7 and 11 to 12 to show any signs of syncretism in his perceptive intelligence | taking in a whole as one vague lump and connecting everything with everything, without checking details | unquizzed
+perceptual intelligence |  | what Binet and Simon call the perceptual intelligence of the child | thinking tied to direct observation, whether or not accompanied by language | unquizzed
+verbal intelligence |  | but it is found in its entirety in his verbal intelligence | thinking cut loose from immediate observation, purely in words | unquizzed
 sui generis | If we consider a certain familiar experience of daily life, we are looking, say, for a solution of some problem. When everything seems quite clear, we have understood, and we experience that sui generis feeling of intellectual satisfaction. | unique, one of a kind; literally, of its own kind; here, the distinctive feeling of intellectual satisfaction when something clicks | answered
 [READINGS]
 Chapter I, section 12, Results and Hypotheses | discussed the paragraph on the gap between private understanding and explaining an idea to another person; Piaget says this gap is especially marked in adolescence, when thought has developed privately without being shaped for communication | summary: explaining makes private reasoning explicit and tests whether another person can follow it
+Chapter I, section 12, the two lists of five points | read both lists (egocentric logic against communicated intelligence); asked how they contrast; then asked whether anyone who uses analogy, like Bible stories, is egocentric | Alex: the lists mirror each other point by point; Piaget means private analogy that only the thinker can follow, and a story the listeners know is communicable, closer to the bracketed mythological box
+Chapter I, section 12, collective judgments of value | asked how one can deduce that values are collective, not personal | Alex: Piaget does not deduce it, he states it; it is a description of how communication behaves, and ordinary reason is left unexamined
+Chapter I, section 12, perceptual intelligence | asked what perceptual intelligence is, and what egocentric logic in perception means, since adults keep perceptual intelligence | Alex's first guess was a leap to conclusions on a private image; the text later says syncretism, checked at the end of the book and in Chapter III; the learner asked Alex to look ahead and Alex did, giving only these definitions
+Chapter I, section 12, syncretism | in his own words: syncretism is seeing the whole in one jump without comparing it to the observed reality; verbal intelligence is thinking with no relation to observable reality; perceptual intelligence leaves syncretism and becomes more like an adult's, while verbal intelligence stays egocentric | confirmed against the text; the ages are 7 to 11 or 12, not 9 to 11; added to the notebook
+[OPEN]
+Why does egocentric logic stay in verbal thought longer than in perceptual thought? (do not raise unprompted)
+[STRENGTHS]
+Asked where Piaget actually argues for collective values, and separated analogy as such from analogy only the thinker can follow
 [POSITION]
-Chapter I, section 12, after the paragraph on adolescent thought and the difficulty of explaining private understanding to others; exact PDF page not confirmed
+Chapter I section 12, PDF page index 42 to 43 (folio unknown)
 ```
 
 </details>
