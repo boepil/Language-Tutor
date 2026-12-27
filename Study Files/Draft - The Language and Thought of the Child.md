@@ -24,12 +24,15 @@
 - Corrections: none (companion book, language help only when asked)
 
 ## Vocabulary covered (one word per bullet, newest on top)
-2026-12-21 (this sitting, newest)
+2026-12-27 (this sitting, newest)
 
 - inextricable: impossible to untangle, so knotted the parts cannot be pulled apart
 - syncretism: taking in a whole as one vague lump and connecting everything with everything, without checking the details
 - perceptual intelligence: thinking tied to direct observation, to what the child sees and handles
 - verbal intelligence: thinking cut loose from observation, carried out purely in words
+
+2026-12-21
+
 - sui generis: unique, one of a kind; literally, of its own kind. In context, Piaget means the distinctive feeling of intellectual satisfaction when something suddenly becomes clear
 
 2026-12-19
@@ -171,13 +174,22 @@ Chapter I sections 11 and 12, PDF page index 39 to 42 (folio unknown)
 
 ```text
 [VOCAB]
+sui generis | If we consider a certain familiar experience of daily life, we are looking, say, for a solution of some problem. When everything seems quite clear, we have understood, and we experience that sui generis feeling of intellectual satisfaction. | unique, one of a kind; literally, of its own kind; here, the distinctive feeling of intellectual satisfaction when something clicks | answered
+[READINGS]
+Chapter I, section 12, Results and Hypotheses | discussed the paragraph on the gap between private understanding and explaining an idea to another person; Piaget says this gap is especially marked in adolescence, when thought has developed privately without being shaped for communication | summary: explaining makes private reasoning explicit and tests whether another person can follow it
+[POSITION]
+Chapter I, section 12, after the paragraph on adolescent thought and the difficulty of explaining private understanding to others; exact PDF page not confirmed
+```
+
+### Session 2026-12-27
+
+```text
+[VOCAB]
 inextricable |  | We need only recall the inextricable chaos of adolescent thought to realize the truth of this distinction. | impossible to untangle, so knotted the parts cannot be pulled apart | unquizzed
 syncretism |  | In this way, a child may cease between the ages of 7 and 11 to 12 to show any signs of syncretism in his perceptive intelligence | taking in a whole as one vague lump and connecting everything with everything, without checking details | unquizzed
 perceptual intelligence |  | what Binet and Simon call the perceptual intelligence of the child | thinking tied to direct observation, whether or not accompanied by language | unquizzed
 verbal intelligence |  | but it is found in its entirety in his verbal intelligence | thinking cut loose from immediate observation, purely in words | unquizzed
-sui generis | If we consider a certain familiar experience of daily life, we are looking, say, for a solution of some problem. When everything seems quite clear, we have understood, and we experience that sui generis feeling of intellectual satisfaction. | unique, one of a kind; literally, of its own kind; here, the distinctive feeling of intellectual satisfaction when something clicks | answered
 [READINGS]
-Chapter I, section 12, Results and Hypotheses | discussed the paragraph on the gap between private understanding and explaining an idea to another person; Piaget says this gap is especially marked in adolescence, when thought has developed privately without being shaped for communication | summary: explaining makes private reasoning explicit and tests whether another person can follow it
 Chapter I, section 12, the two lists of five points | read both lists (egocentric logic against communicated intelligence); asked how they contrast; then asked whether anyone who uses analogy, like Bible stories, is egocentric | Alex: the lists mirror each other point by point; Piaget means private analogy that only the thinker can follow, and a story the listeners know is communicable, closer to the bracketed mythological box
 Chapter I, section 12, collective judgments of value | asked how one can deduce that values are collective, not personal | Alex: Piaget does not deduce it, he states it; it is a description of how communication behaves, and ordinary reason is left unexamined
 Chapter I, section 12, perceptual intelligence | asked what perceptual intelligence is, and what egocentric logic in perception means, since adults keep perceptual intelligence | Alex's first guess was a leap to conclusions on a private image; the text later says syncretism, checked at the end of the book and in Chapter III; the learner asked Alex to look ahead and Alex did, giving only these definitions
