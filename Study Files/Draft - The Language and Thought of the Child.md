@@ -11,8 +11,8 @@
 4. "Syncretism is seeing the whole in one jump without comparing it to the observed reality. Perceptual intelligence, between seven and eleven, leaves syncretism and becomes more like an adult's, while verbal intelligence, thinking that is separate from immediate observation, keeps very obvious traces of it." (Chapter I, Results and Hypotheses, PDF page 43)
 
 ## Where we stopped
-- Stopped at: end of Chapter I (Results and Hypotheses), PDF page index 44 (printed folio not available; the running header on page 44 shows 29), body line 26, at the end of the line "another."
-- Next: PDF page index 45, line 1, "CHAPTER II" (position only, never read out)
+- Stopped at: Chapter II (Types and stages in the conversation of children between the ages of four and seven), section 1 (Check of the coefficient of egocentrism), PDF page index 46 (printed folio not available; the running header on page 46 shows 31), body line 13, at the end of the line "children is 6, this is an interesting confirmation of the conclusions of the last chapter."
+- Next: PDF page index 46, line 14, "§ 2. TYPES OF CONVERSATION BETWEEN CHILDREN." (position only, never read out)
 - Source: Books/The language and thought of the child .pdf in the repo (Routledge third edition, Taylor and Francis e-Library)
 - Section 1 (the example of the talk taken down) was skipped by the learner; he then read from the start of section 11
 
@@ -24,7 +24,11 @@
 - Corrections: none (companion book, language help only when asked)
 
 ## Vocabulary covered (one word per bullet, newest on top)
-2026-12-27 (this sitting, newest)
+2026-12-28 (this sitting, newest)
+
+- verbatim: word for word, exactly as it was said
+
+2026-12-27
 
 - inextricable: impossible to untangle, so knotted the parts cannot be pulled apart
 - syncretism: taking in a whole as one vague lump and connecting everything with everything, without checking the details
@@ -61,6 +65,7 @@ Earlier sittings
 ## Slips to watch
 - Alex: took "autistic" for "artistic" in the transcript; the learner had read it right. Transcription noise is common (names like Egger, Preyer, Cramaussel), so check the text before correcting
 - Alex: repeated a garbled "Millet" as a third teacher at the Maison des Petits; the text names only Mlles Audemars and Lafendel
+- Alex: transcription turned the coefficients 0.47 and 0.43 into "zero for 7, 0 for 3"; check numbers against the text
 
 ## What you worked out
 - Piaget names two uses of speech: stating facts, and commanding or stirring feeling and action
@@ -201,6 +206,17 @@ Why does egocentric logic stay in verbal thought longer than in perceptual thoug
 Asked where Piaget actually argues for collective values, and separated analogy as such from analogy only the thinker can follow
 [POSITION]
 Chapter I section 12, PDF page index 42 to 44 (folio unknown)
+```
+
+### Session 2026-12-28
+
+```text
+[VOCAB]
+verbatim |  | One of the first results of these verbatim reports was to show that the talk taken down could be classed in the same categories as those which had been used for Lev and Pie. | word for word, exactly as it was said; a verbatim report writes down every word, with nothing summed up | unquizzed
+[READINGS]
+Chapter II, section 1, the coefficients | asked what the numbers mean (a transcription slip had turned 0.47 and 0.43 into zero for seven, zero for three); then asked what a 0.47 conversation sounds like | Alex: the coefficient is the share of a child's talk that is egocentric, 0.47 is about 47 percent; Alex gave an invented example to show the feel, not a quote from the book
+[POSITION]
+Chapter II section 1, PDF page index 45 to 46 (folio unknown)
 ```
 
 </details>
